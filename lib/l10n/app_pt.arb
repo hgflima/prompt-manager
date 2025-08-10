@@ -1,0 +1,131 @@
+{
+  "@@locale": "pt",
+  "appTitle": "Gerenciador de Prompts",
+  "@appTitle": {
+    "description": "Título da aplicação"
+  },
+  
+  "allPrompts": "Todos os Prompts",
+  "favorites": "Favoritos",
+  "favoritePrompts": "Prompts Favoritos",
+  "categories": "Categorias",
+  
+  "searchPrompts": "Buscar prompts...",
+  "noPromptsYet": "Nenhum prompt ainda",
+  "clickToAddFirst": "Clique no botão + para adicionar seu primeiro prompt",
+  
+  "newPrompt": "Novo Prompt",
+  "editPrompt": "Editar Prompt",
+  
+  "title": "Título",
+  "enterTitle": "Digite o título do prompt",
+  "pleaseEnterTitle": "Por favor, digite um título",
+  
+  "category": "Categoria",
+  "enterCategory": "Digite a categoria (ex: Programação, Escrita, Análise)",
+  "general": "Geral",
+  
+  "tags": "Tags",
+  "enterTags": "Digite as tags separadas por vírgulas",
+  
+  "promptContent": "Conteúdo do Prompt",
+  "enterPromptContent": "Digite seu prompt aqui...",
+  "pleaseEnterContent": "Por favor, digite o conteúdo do prompt",
+  
+  "cancel": "Cancelar",
+  "create": "Criar",
+  "update": "Atualizar",
+  "delete": "Excluir",
+  "edit": "Editar",
+  
+  "deletePrompt": "Excluir Prompt",
+  "deletePromptConfirmation": "Tem certeza que deseja excluir \"{title}\"?",
+  "@deletePromptConfirmation": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "copyToClipboard": "Copiar para área de transferência",
+  "toggleFavorite": "Alternar favorito",
+  "promptCopied": "Prompt copiado para a área de transferência",
+  
+  "importExport": "Importar/Exportar",
+  "importPrompts": "Importar Prompts",
+  "exportPromptsJson": "Exportar Prompts (JSON)",
+  "exportAsMarkdown": "Exportar como Markdown",
+  
+  "importedPrompts": "Importados {count} prompts",
+  "@importedPrompts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "promptsExportedSuccessfully": "Prompts exportados com sucesso",
+  "exportedToMarkdown": "Exportado para Markdown",
+  
+  "error": "Erro: {message}",
+  "@error": {
+    "placeholders": {
+      "message": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "failedToExportPrompts": "Falha ao exportar prompts: {error}",
+  "@failedToExportPrompts": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "failedToImportPrompts": "Falha ao importar prompts: {error}",
+  "@failedToImportPrompts": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "failedToExportToMarkdown": "Falha ao exportar para Markdown: {error}",
+  "@failedToExportToMarkdown": {
+    "placeholders": {
+      "error": {
+        "type": "String"
+      }
+    }
+  },
+  
+  "invalidImportFileFormat": "Formato de arquivo de importação inválido",
+  
+  "promptCollection": "Coleção de Prompts",
+  "exportedOn": "Exportado em: {date}",
+  "@exportedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "totalPrompts": "Total de prompts: {count}",
+  "@totalPrompts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  
+  "dateFormat": "d 'de' MMM 'de' yyyy",
+  "@dateFormat": {
+    "description": "Formato de data usado na aplicação"
+  }
+}

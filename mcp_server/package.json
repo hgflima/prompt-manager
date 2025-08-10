@@ -1,0 +1,14 @@
+{
+  "name": "prompt-manager-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Prompt Manager integration with Claude Desktop",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "sqlite3": "^5.1.7"
+  }
+}

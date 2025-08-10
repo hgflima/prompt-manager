@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "prompt-manager": {
+      "command": "node",
+      "args": [
+        "/Users/henriquelima/Documents/dev/prompt-manager/prompt_manager/mcp_server/index.js"
+      ]
+    }
+  }
+}
